@@ -5,7 +5,8 @@ Unofficial add-on for WibWobYT's Yo-kai Watch 3 HD. No game files are included: 
 NOTE TO WibWobYT: If you want to use this for the project then just use it, no need to ask. You were probably going to do something like this anyways. If you want me to take it down, all you need to do is ask.
 
 SET UP (drag and drop)
-1. Download and extract the original Yo-kai Watch 3 HD.
+1. Download and extract the original Yo-kai Watch 3 HD. (https://github.com/WibWobYT/yw3-hd/releases/download/LAUNCH/YW3-HD-Launcher.zip
+)
 2. Open this zip and drag everything inside it into that folder, next to Launcher.exe.
    Already using the European version? Drop the files into the folder you already have.
 3. Close the game and the launcher if open, then double-click Add-USA.bat.
