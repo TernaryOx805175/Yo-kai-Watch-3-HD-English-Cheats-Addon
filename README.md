@@ -26,7 +26,7 @@ CHEATS
 1. Open the game's launcher, click Settings, then the Cheats tab.
 2. Tick the cheats you want, click OK, then start the game.
 
-"Remove outlines" is included, turned off.
+"Remove outlines" for the USA version is included, turned off.
 To add more, click "Edit cheats..." in that tab, paste them at the bottom of the file and save it.
 Codes must be made for your exact version of the game (USA or Europe, and the base game, not update 1.3).
 
