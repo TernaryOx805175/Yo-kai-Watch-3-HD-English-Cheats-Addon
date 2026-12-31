@@ -1,4 +1,4 @@
-# Yo-kai Watch 3 HD - English & Cheats Addon
+# Yo-kai Watch 3 HD - USA & Cheats Addon
 
 Unofficial add-on for WibWobYT's Yo-kai Watch 3 HD. No game files are included: you need your own ROM.
 
